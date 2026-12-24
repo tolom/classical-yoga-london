@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tolom.github.io/classical-yoga-london/sitemap.xml
